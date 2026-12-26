@@ -1,0 +1,25 @@
+{
+  "name": "solana-jupiter-grid-bot",
+  "version": "0.1.0",
+  "description": "Paper-by-default Solana Jupiter grid trading bot starter with an offline grid spacing, break-even and fee calculator, plus OpenGrid MCP paper grid examples.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "homepage": "https://opengrid.us/solana-grid-bot",
+  "repository": { "type": "git", "url": "https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot.git" },
+  "scripts": {
+    "build": "tsc -p .",
+    "typecheck": "tsc -p . --noEmit",
+    "calc": "node dist/examples/grid-calculator.js",
+    "discover": "node dist/examples/01-keyless-discovery.js",
+    "paper-grid": "node dist/examples/02-paper-grid.js",
+    "signup": "node dist/examples/03-agent-signup.js",
+    "test": "node --test dist/test/grid-calculator.test.js",
+    "test:py": "python3 -m unittest discover -s test -p 'test_*.py'",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}

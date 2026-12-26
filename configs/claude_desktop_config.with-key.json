@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "opengrid": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.opengrid.us/mcp",
+        "--header",
+        "X-API-Key:${OPENGRID_API_KEY}"
+      ],
+      "env": {
+        "OPENGRID_API_KEY": "ogk_live_your_key_here"
+      }
+    }
+  }
+}
