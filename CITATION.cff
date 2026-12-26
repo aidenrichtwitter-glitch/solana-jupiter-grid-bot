@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Solana Jupiter Grid Bot"
+type: software
+authors:
+  - name: "OpenGrid"
+    website: "https://opengrid.us"
+repository-code: "https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot"
+url: "https://opengrid.us"
+abstract: "Paper-by-default Solana Jupiter grid trading bot starter with an offline grid spacing, break-even and fee calculator."
+license: MIT
+keywords:
+  - "solana"
+  - "grid bot"
+  - "jupiter"
+  - "paper trading"
+  - "grid trading"

@@ -309,6 +309,10 @@ See the sister repo [jupiter-perps-paper-trading](https://github.com/aidenrichtw
 
 Educational software. Calculator outputs are deterministic math on your inputs, not a backtest or forecast. Paper results do not predict live results. Nothing here is financial advice.
 
+## For AI agents
+
+Coding agents: see [AGENTS.md](AGENTS.md). A machine-readable index of this repo is in [llms.txt](llms.txt).
+
 ## License
 
 [MIT](LICENSE)
