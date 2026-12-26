@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](package.json)
 [![Python](https://img.shields.io/badge/python-%3E%3D3.9-blue)](python/)
+[![npm opengrid-mcp](https://img.shields.io/npm/v/opengrid-mcp?label=npm%20opengrid-mcp&color=cb3837)](https://www.npmjs.com/package/opengrid-mcp)
+[![PyPI opengrid-sdk](https://img.shields.io/pypi/v/opengrid-sdk?label=PyPI%20opengrid-sdk&color=3775a9)](https://pypi.org/project/opengrid-sdk/)
 
 A **Solana grid trading bot** starter for grids routed through the **Jupiter** aggregator, built **paper-first**. It ships an offline **Jupiter grid spacing, break-even and fee calculator** in TypeScript and Python, plus runnable scripts that open, monitor, replay and close a **free Solana paper trading grid bot** through the hosted [OpenGrid](https://opengrid.us) MCP server and Agent API.
 
@@ -13,6 +15,15 @@ A **Solana grid trading bot** starter for grids routed through the **Jupiter** a
 - Platform: https://opengrid.us
 - Docs: https://docs.opengrid.us/
 - Hosted MCP endpoint: `https://mcp.opengrid.us/mcp`
+
+## Install via npm or PyPI
+
+To talk to the hosted OpenGrid MCP server (`https://mcp.opengrid.us/mcp`, 52 MCP tools: 3 keyless, 49 require `X-API-Key`) from a client or script without cloning this repo:
+
+- npm: [opengrid-mcp](https://www.npmjs.com/package/opengrid-mcp), run `npx -y opengrid-mcp` (stdio bridge for Claude Desktop and Windsurf, plus a JavaScript client). Check connectivity with `npx -y opengrid-mcp --check`.
+- PyPI: [opengrid-sdk](https://pypi.org/project/opengrid-sdk/), install with `pip install opengrid-sdk` (zero-dependency Python client).
+
+Setup details: [MCP quickstart](https://docs.opengrid.us/mcp-quickstart.html#packages).
 
 ## Contents
 
