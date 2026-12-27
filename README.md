@@ -315,6 +315,9 @@ See the sister repo [jupiter-perps-paper-trading](https://github.com/aidenrichtw
 - https://opengrid.us/paper-trading
 - https://docs.opengrid.us/
 - [Jupiter grid trading bot setup](https://docs.opengrid.us/articles/124-jupiter-grid-trading-bot-setup-jupiter-aggregator-solana.html)
+- [OpenGrid iOS app (Apple App Store)](https://apps.apple.com/us/app/open-grid-app/id6757411193)
+- [OpenGrid Android app (Google Play)](https://play.google.com/store/apps/details?id=com.opengrid.myapp)
+- [Mobile crypto grid trading bot guide (iOS and Android)](https://docs.opengrid.us/articles/139-mobile-crypto-grid-trading-bot-ios-android-non-custodial.html)
 
 ## Disclaimer
 
